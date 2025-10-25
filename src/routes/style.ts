@@ -1,5 +1,5 @@
 import { config } from "@/config.ts";
-import { AvatarRequest, avatarHandler } from "@/handler/avatar.ts";
+import { avatarHandler, AvatarRequest } from "@/handler/avatar.ts";
 import { schemaHandler } from "@/handler/schema.ts";
 import type { Core } from "@/types.ts";
 import { parseQueryString } from "@/utils/query-string.ts";

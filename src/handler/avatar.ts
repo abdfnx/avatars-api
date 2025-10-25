@@ -23,9 +23,9 @@ export function avatarHandler(app: FastifyInstance, core: Core, style: any) {
     if (request.params.format === "png") {
       options["size"] = options["size"]
         ? Math.min(
-            Math.max(options["size"], config.png.size.min),
-            config.png.size.max,
-          )
+          Math.max(options["size"], config.png.size.min),
+          config.png.size.max,
+        )
         : config.png.size.default;
     }
 
@@ -33,9 +33,9 @@ export function avatarHandler(app: FastifyInstance, core: Core, style: any) {
     if (request.params.format === "jpg" || request.params.format === "jpeg") {
       options["size"] = options["size"]
         ? Math.min(
-            Math.max(options["size"], config.jpeg.size.min),
-            config.jpeg.size.max,
-          )
+          Math.max(options["size"], config.jpeg.size.min),
+          config.jpeg.size.max,
+        )
         : config.jpeg.size.default;
     }
 
@@ -43,9 +43,9 @@ export function avatarHandler(app: FastifyInstance, core: Core, style: any) {
     if (request.params.format === "webp") {
       options["size"] = options["size"]
         ? Math.min(
-            Math.max(options["size"], config.webp.size.min),
-            config.webp.size.max,
-          )
+          Math.max(options["size"], config.webp.size.min),
+          config.webp.size.max,
+        )
         : config.webp.size.default;
     }
 
@@ -53,9 +53,9 @@ export function avatarHandler(app: FastifyInstance, core: Core, style: any) {
     if (request.params.format === "avif") {
       options["size"] = options["size"]
         ? Math.min(
-            Math.max(options["size"], config.avif.size.min),
-            config.avif.size.max,
-          )
+          Math.max(options["size"], config.avif.size.min),
+          config.avif.size.max,
+        )
         : config.avif.size.default;
     }
 

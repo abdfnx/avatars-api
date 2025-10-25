@@ -33,7 +33,7 @@ export const config: Config = {
     exif: true,
   },
   avif: {
-    enabled:true,
+    enabled: true,
     size: {
       min: 1,
       max: 256,
